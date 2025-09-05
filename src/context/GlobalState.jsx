@@ -6,14 +6,17 @@ import usePersistState from "../hook/usePersistState";
 const defaultValues = {
   favorites: [],
   setFavorites: () => {},
+  user:null,
+  setUser:()=>{}
 };
 
 const GlobalContext = createContext(defaultValues);
 
 export const GlobalStateProvider = ({ children }) => {
   const [favorites, setFavorites] = usePersistState([], "favorites");
+  const [user,setUser] = useState(null)
   return (
-    <GlobalContext.Provider value={{ favorites, setFavorites }}>
+    <GlobalContext.Provider value={{ favorites, setFavorites,user,setUser }}>
       {children}
     </GlobalContext.Provider>
   );

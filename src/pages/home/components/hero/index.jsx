@@ -59,7 +59,7 @@ export default function Hero() {
       <SearchMeals
         handleChange={handleChange}
         searchResult={searchResult?.meals?.filter((meal) =>
-          meal.strMeal.toLowerCase().startsWith(query.toLowerCase())
+          meal.strMeal.toLowerCase().includes(query.toLowerCase())
         )}
         loading={loading}
         isQuery={query.length > 0}

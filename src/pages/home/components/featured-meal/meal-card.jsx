@@ -42,7 +42,7 @@ export default function MealCard({ meal = {}, isLoading }) {
   const tags = strTags ? strTags.split(",").filter((tag) => tag.trim()) : [];
 
   return (
-    <Link to={`recipe/${idMeal}`}>
+    <Link to={`recipe/${idMeal}/name/${strMeal}`}>
       <div className="group relative w-80 h-96 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 hover:border-orange-200 cursor-pointer transform hover:-translate-y-2">
         {/* Gradient overlay on hover */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 pointer-events-none"></div>

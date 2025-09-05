@@ -163,7 +163,7 @@ const FavoriteMealsAsideModel = memo((props) => {
 
                     {/* Meal Info */}
                     <div className="flex-1 min-w-0">
-                      <Link to={`/recipe/${meal.idMeal}`}
+                      <Link to={`/recipe/${meal.idMeal}/name/${meal.strMeal}`}
                         className={`text-lg font-bold text-gray-800 truncate mb-1 transform transition-all duration-500 ${
                           isVisible
                             ? "translate-y-0 opacity-100"

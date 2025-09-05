@@ -30,7 +30,7 @@ export default function MealCard({ mealData = {} }) {
             </h3>
             <div className="mt-3 flex items-center justify-between">
               <span className="text-slate-500 text-xs">{categoryName}</span>
-              <Link to={`/recipe/${idMeal}`} className="text-orange-500 hover:text-orange-400 text-xs font-medium hover:underline transition-colors">
+              <Link to={`/recipe/${idMeal}/name/${strMeal}`} className="text-orange-500 hover:text-orange-400 text-xs font-medium hover:underline transition-colors">
                 View Recipe →
               </Link>
             </div>

@@ -12,7 +12,6 @@ import Externallink from "./components/external-link";
 import Tags from "./components/tags";
 import Instructions from "./components/instructions";
 import IngredientList from "./components/ingredient-list";
-import Header from "./components/header";
 import Banner from "./components/banner";
 // import CookingTimer from "./components/cooking-timer";
 
@@ -116,7 +115,6 @@ export default function RecipePage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-orange-50 to-orange-100">
-      <Header strMeal={mealData.name} strArea={mealData.area} />
 
       <div className="container mx-auto px-4 py-8 max-w-6xl">
         <Banner meal={meal} />

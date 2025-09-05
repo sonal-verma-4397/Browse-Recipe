@@ -93,7 +93,7 @@ function SearchResults({
       {result.length > 0 && (
         <ul className="py-2">
           {result.map((item, index) => (
-            <Link key={item.strMeal} to={`recipe/${item.idMeal}`}>
+            <Link key={item.strMeal} to={`recipe/${item.idMeal}/name/${item.strMeal}`}>
               <li
                 className={`px-4 py-3 cursor-pointer transition-all duration-150 flex items-center group ${
                   selectedIndex === index
